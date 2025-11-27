@@ -1,0 +1,441 @@
+Channel,Region,Fresh,Milk,Grocery,Frozen,Detergents_Paper,Delicassen,kmeans_cluster,recommended_offer,dbscan_label,Cluster,Persona,Recommended_Offer,PC1,PC2
+2,3,12669,9656,7561,214,2674,1338,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,650.0221220654075,1585.51909007408
+2,3,7057,9810,9568,1762,3293,1776,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4426.804979365348,4042.451508839935
+2,3,6353,8808,7684,2405,3516,7844,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4841.998706804876,2578.7621759984268
+1,3,13265,1196,4221,6404,507,1788,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,990.3464368866098,-6279.805996631854
+2,3,22615,5410,7198,3915,1777,5185,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,10657.998731160058,-2159.7258151801543
+2,3,9413,8259,5126,666,1795,1451,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2765.9615927071336,-959.8707271339308
+2,3,12126,3199,6975,480,3140,545,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-715.5508922051413,-2013.0022656677993
+2,3,7579,4956,9426,1669,3321,2566,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4474.583666973951,1429.4969720376394
+1,3,5963,3648,6192,425,1716,750,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6712.095397181721,-2205.90915597647
+2,3,6006,11093,18881,1159,7425,2098,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-4823.6343540653,13480.559204888397
+2,3,3366,5403,12974,4400,5977,1744,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-7974.828984548247,5711.218925179855
+2,3,13146,1124,4523,1420,549,497,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,36.393779027252094,-6037.896409466894
+2,3,31714,12319,11757,287,3881,2931,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,19940.20205018505,4591.286479664537
+2,3,21217,6208,14982,3095,6707,602,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,9396.69557901742,5913.157036812438
+2,3,24653,9465,12091,294,5058,2168,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,12660.37043259074,4541.945434970832
+1,3,10253,1114,3821,397,964,412,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2997.725899905581,-6093.879299399293
+2,3,1020,8816,12121,134,4508,1080,0,Bulk Grocery Discounts + Loyalty Program,1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10589.523558621848,6584.215943032088
+1,3,5876,6157,2933,839,370,4478,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6367.095180287921,-3680.712672594889
+2,3,18601,6327,10099,2205,2767,3181,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,6623.825335984975,1254.7195255447987
+1,3,7780,2495,9464,669,2518,501,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4861.531569109897,-225.59226591497827
+2,3,17546,4519,4602,1066,2259,2124,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4794.244163061225,-3988.7993578382793
+1,3,5567,871,2010,3383,375,569,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7244.866838633231,-7347.723254074024
+1,3,31276,1917,4469,9408,2381,4334,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,19299.2656835783,-6936.810676069051
+2,3,26373,36423,22019,5154,4337,16523,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,19941.088235879673,26312.65460166573
+2,3,22647,9776,13792,2915,4482,5778,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,11493.074850069863,6171.386509062819
+2,3,16165,4230,7595,201,4003,57,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,3309.9446689077504,-1161.2567515679239
+1,3,9898,961,2861,3151,242,833,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2968.6390624658998,-7158.86853589111
+1,3,14276,803,3045,485,100,518,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,872.16023063781,-7603.888195920436
+2,3,4113,20484,25957,1158,8604,5206,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-4895.518967841168,24552.37355406161
+1,3,43088,2100,2609,1200,1107,823,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,29261.093041948538,-10083.337502486838
+1,3,18815,3610,11107,1148,2134,2963,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,6394.148879049497,376.4173215743831
+1,3,2612,4339,3133,2088,820,985,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9813.276728071138,-4162.831536195402
+1,3,21632,1318,2886,266,918,405,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,8061.356143236166,-7976.990617852014
+1,3,29729,4786,7326,6130,361,1083,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,17605.45098090414,-3963.5717834528878
+1,3,1502,1979,2262,425,483,395,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-11528.015600756225,-6048.978249121657
+2,3,688,5491,11091,833,4239,436,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11315.516423630885,3970.2269261197343
+1,3,29955,4362,5428,1729,862,4626,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,17225.166753939593,-5190.81924087333
+2,3,15168,10556,12477,1920,6506,714,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,3692.391043966765,6864.586473457286
+2,3,4591,15729,16709,33,6956,433,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-6058.938868512825,14122.307763406918
+1,3,56159,555,902,10002,212,2916,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,43223.09733358137,-14003.594640062805
+1,3,24025,4332,4757,9510,1145,5864,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,12657.24053653268,-5035.032889924716
+1,3,19176,3065,5956,2033,2575,2802,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,6484.405736245399,-3747.754270314681
+2,3,10850,7555,14961,188,6899,46,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1047.2638728979146,7831.460045990885
+2,3,630,11095,23998,787,9529,72,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-9967.853638995512,18648.76241637545
+2,3,9670,7027,10471,541,4618,65,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2468.709635233272,3417.668224676425
+2,3,5181,22044,21531,1740,7353,4985,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-3853.4584074574195,21374.176102602964
+2,3,3103,14069,21955,1668,6792,1452,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-7070.678613590529,17409.428038749043
+2,3,44466,54259,55571,7782,24171,6465,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,41411.31630668889,65788.2978858833
+2,3,11519,6152,10868,584,5121,1476,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-645.5983580582779,3328.8701450240405
+2,3,4967,21412,28921,1798,13583,1163,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-3979.648675802542,28779.19422542573
+1,3,6269,1095,1980,3860,609,2162,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6354.520902665507,-7165.284512040819
+1,3,3347,4051,6996,239,1538,301,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9226.063319973524,-1181.1099441151873
+2,3,40721,3916,5876,532,2587,1278,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,27289.520965913063,-5807.651286482978
+2,3,491,10473,11532,744,5611,224,0,Bulk Grocery Discounts + Loyalty Program,2,0,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-10914.692803631553,7389.762466456228
+1,3,27329,1449,1947,2436,204,1333,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,13981.644311795351,-9506.07390140363
+1,3,5264,3683,5005,1057,2024,1130,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7343.500112492902,-2895.73986117442
+2,3,4098,29892,26866,2616,17740,1340,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-3819.71918845819,33191.60420559067
+2,3,5417,9933,10487,38,7572,1282,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-6283.369283043114,6557.3931836702905
+1,3,13779,1970,1648,596,227,436,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,452.70330638925225,-7975.486362013311
+1,3,6137,5360,8040,129,3084,1603,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6217.640929131312,624.9204825439792
+2,3,8590,3045,7854,96,4095,225,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4220.191776480686,-691.3817530221158
+2,3,35942,38369,59598,3254,26701,2017,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,30398.84070551715,62369.37289985715
+2,3,7823,6245,6544,4154,4074,964,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3993.251281646104,0.9210121186370088
+2,3,9396,11601,15775,2896,7677,1295,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1434.5657906179458,11006.449439993145
+1,3,4760,1227,3250,3724,1247,1145,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7828.447047393064,-5781.641592458253
+2,3,85,20959,45828,36,24231,1423,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-8087.406588198161,45950.83908619445
+1,3,9,1534,7417,175,3468,27,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12806.881692518251,-1097.5700685042875
+2,3,19913,6759,13462,1256,5141,834,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7843.171151425306,4654.9383062372835
+1,3,2446,7260,3993,5870,788,3095,1,Fresh Produce Partnership Offers,-1,1,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-8848.308773072378,-1942.3162292825073
+1,3,8352,2820,1293,779,656,144,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4760.8326246054785,-7071.546440508832
+1,3,16705,2037,3202,10643,116,1365,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5008.662839471281,-7252.027332750331
+1,3,18291,1266,21042,5373,4173,14472,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7622.96608230112,8144.471430810727
+1,3,4420,5139,2661,8872,1321,181,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7004.446670653627,-4300.944746633427
+2,3,19899,5332,8713,8132,764,648,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,8430.182403279881,-1449.1779971119186
+2,3,8190,6343,9794,1285,1901,1780,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3789.2118731518385,1802.232111760195
+1,3,20398,1137,3,4407,3,975,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7333.170547799322,-10517.508139180318
+1,3,717,3587,6532,7530,529,894,1,Fresh Produce Partnership Offers,-1,1,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10720.74518166952,-1955.6087193407375
+2,3,12205,12697,28540,869,12034,1009,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1867.8510036529624,22634.71584680878
+1,3,10766,1175,2067,2096,301,167,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2350.453368035929,-7748.3029873584055
+1,3,1640,3259,3655,868,1202,1653,1,Fresh Produce Partnership Offers,-1,1,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11004.310836698669,-4012.721145910401
+1,3,7005,829,3009,430,610,529,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6238.532372902621,-6625.743269616933
+2,3,219,9540,14403,283,7818,156,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11207.132865867454,9944.870211428339
+2,3,10362,9232,11009,737,3537,2342,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1300.0630782207008,4621.180828145196
+1,3,20874,1563,1783,2320,550,772,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7623.499550604027,-8762.093613500323
+2,3,11867,3327,4814,1178,3837,120,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1013.461920068763,-3353.32315389235
+2,3,16117,46197,92780,1026,40827,2944,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,13653.677410665494,99226.73412464438
+2,3,22925,73498,32114,987,20070,903,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,19878.456632586276,58470.62453826385
+1,3,43265,5025,8117,6312,1579,14351,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,31824.24684028777,-3533.844016312619
+1,3,7864,542,4042,9735,165,46,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3982.8985100634036,-6443.329490340495
+1,3,24904,3836,5330,3443,454,3178,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,12388.320806717764,-5242.157826405339
+1,3,11405,596,1638,3347,69,360,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1617.623813255641,-8542.818961037417
+1,3,12754,2762,2530,8693,627,1117,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,879.2634112123524,-6745.801580606857
+2,3,9198,27472,32034,3232,18906,5130,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,1529.142315283034,35961.51367054838
+1,3,11314,3090,2062,35009,71,2698,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,3605.220813723774,-7380.789526236909
+2,3,5626,12220,11323,206,5038,244,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-5777.8975013396,7364.932766547725
+1,3,3,2920,6252,440,223,709,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12606.759519924493,-2424.367948250864
+2,3,23,2616,8118,145,3874,217,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12613.444234543998,154.70751275045586
+1,3,403,254,610,774,54,63,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-12878.346116899638,-8262.52235412787
+1,3,503,112,778,895,56,132,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-12764.440548764582,-8215.970144394201
+1,3,9658,2182,1909,5639,215,323,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2769.088375846275,-7315.990877430642
+2,3,11594,7779,12144,3252,8035,3029,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,195.05348803792367,6238.743928310785
+2,3,1420,10810,16267,1593,6766,1838,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-9444.126287194777,11579.448521931075
+2,3,2932,6459,7677,2561,4573,1386,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-8891.331020451722,1754.8380014411287
+1,3,56082,3504,8906,18028,1480,2498,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,45183.31110117784,-6064.936092855538
+1,3,14100,2132,3445,1336,1491,548,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1007.8526102285123,-6099.094907183784
+1,3,15587,1014,3970,910,139,1378,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,2357.944639048321,-6877.428465193064
+2,3,1454,6337,10704,133,6830,1831,0,Bulk Grocery Discounts + Loyalty Program,1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10518.710134212444,5065.318413620795
+2,3,8797,10646,14886,2471,8969,1438,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2254.081539988956,10388.533983045616
+2,3,1531,8397,6981,247,2505,1236,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10415.635930333458,1656.4853689182764
+2,3,1406,16729,28986,673,836,3,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-8181.093372727744,22105.013903681873
+1,3,11818,1648,1694,2276,169,1647,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1159.6193539881097,-7873.011811743716
+2,3,12579,11114,17569,805,6457,1519,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1430.404939426904,11381.082295492806
+1,3,19046,2770,2469,8853,483,2708,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7154.59748654947,-7449.091771548939
+1,3,14438,2295,1733,3220,585,1561,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1614.7540100822844,-7669.874306088163
+1,3,18044,1080,2000,2555,118,1266,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4887.219451916457,-8666.303666911326
+1,3,11134,793,2988,2715,276,610,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1856.0409815610328,-7277.280326579739
+1,3,11173,2521,3355,1517,310,222,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1795.1619293157637,-6096.971703735071
+1,3,6990,3880,5380,1647,319,1160,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5507.080975139874,-3330.576469541903
+1,3,20049,1891,2362,5343,411,933,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7365.780548403049,-8157.141982918276
+1,3,8258,2344,2147,3896,266,635,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4346.644151378559,-6826.518624411006
+1,3,17160,1200,3412,2417,174,1136,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4095.1230403889986,-7411.377361556259
+1,3,4020,3234,1498,2395,264,255,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8671.85817030225,-6389.21962085787
+1,3,12212,201,245,1991,25,860,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1135.3957393758647,-9863.06971258217
+2,3,11170,10769,8814,2194,1976,143,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-376.5979956276533,2923.1719316634462
+1,3,36050,1642,2961,4787,500,1621,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,22959.547967896717,-9515.312854657435
+1,3,76237,3473,7102,16538,778,918,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,64420.95895419006,-10008.46159859477
+1,3,19219,1840,1658,8195,349,483,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,6910.084275589959,-8731.657972905721
+2,3,21465,7243,10685,880,2386,2749,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,9339.077425755791,1719.4072764706489
+1,3,140,8847,3823,142,1062,3,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12003.602632497355,-967.7806065413461
+1,3,42312,926,1510,1718,410,1819,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,28445.071381720903,-11650.852635834472
+1,3,7149,2428,699,6316,395,911,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5121.945250019327,-7750.097170643119
+1,3,2101,589,314,346,70,310,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-11246.308906052273,-8475.916632647612
+1,3,14903,2032,2479,576,955,328,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1593.4461605238448,-7172.263427709631
+1,3,9434,1042,1235,436,256,396,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3955.5313864448017,-8278.008239902865
+1,3,7388,1882,2174,720,47,537,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5739.596085705917,-6974.080682377876
+1,3,6300,1289,2591,1170,199,326,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6795.146233387616,-6805.6985768409695
+1,3,4625,8579,7030,4575,2447,1542,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-6688.476694085077,1360.8285865574726
+1,3,3087,8080,8282,661,721,36,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-8860.557952083345,1587.5815045706458
+1,3,13537,4257,5034,155,249,3271,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,827.6339953596271,-4002.006722759702
+1,3,5387,4979,3343,825,637,929,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7207.865157797169,-4025.5121676291337
+1,3,17623,4280,7305,2279,960,2616,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5234.307361701305,-2523.0815001635456
+1,3,30379,13252,5189,321,51,1450,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,18276.72760322549,-1286.1996769202879
+1,3,37036,7152,8253,2995,20,3,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,24535.96447240303,-2970.181336000426
+1,3,10405,1596,1096,8425,399,318,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1737.8122193376184,-8307.728884340297
+1,3,18827,3677,1988,118,516,201,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5519.172694587893,-7292.302086803676
+2,3,22039,8384,34792,42,12591,4430,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,11436.249482452144,24516.856251479825
+1,3,7769,1936,2177,926,73,520,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5330.761063527682,-6981.405684384503
+1,3,9203,3373,2707,1286,1082,526,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3675.507078596276,-5631.335917444128
+1,3,5924,584,542,4052,283,434,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6927.977531716225,-8711.533748500005
+1,3,31812,1433,1651,800,113,1440,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,18097.964705841143,-10233.0400159613
+1,3,16225,1825,1765,853,170,1067,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,2913.474833721166,-8221.000158468642
+1,3,1289,3328,2022,531,255,1774,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11475.634934997302,-5519.678343075944
+1,3,18840,1371,3135,3001,352,184,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5762.270338893091,-7721.0439125229395
+1,3,3463,9250,2368,779,302,1627,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8586.255302067055,-2436.881249299773
+1,3,622,55,137,75,7,8,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-12827.625865531207,-8758.273386142262
+2,3,1989,10690,19460,233,11577,2153,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-8926.220962524587,15697.14753447614
+2,3,3830,5291,14855,317,6694,3182,3,Frozen & Long-life Products Bulk Deals,-1,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-7948.759034378599,7460.833134505088
+1,3,17773,1366,2474,3378,811,418,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4749.161502500074,-7937.008965505203
+2,3,2861,6570,9618,930,4004,1682,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9052.097676823672,3143.5954357289957
+2,3,355,7704,14682,398,8077,303,0,Bulk Grocery Discounts + Loyalty Program,2,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11253.941746559969,9297.0024395985
+2,3,1725,3651,12822,824,4424,2157,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10304.768081969243,4395.969765530968
+1,3,12434,540,283,1092,3,2233,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-918.4974584418178,-9596.549585651774
+1,3,15177,2024,3810,2665,232,610,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,2284.553432263243,-6476.172503042226
+2,3,5531,15726,26870,2367,13726,446,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-4207.298223539452,24216.41495821852
+2,3,5224,7603,8584,2540,3674,238,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6533.699019173127,2391.3026235626476
+2,3,15615,12653,19858,4425,7108,2379,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5328.076753267944,13808.41472896977
+2,3,4822,6721,9170,993,4973,3637,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-7010.472038464731,3126.4593018818505
+1,3,2926,3195,3268,405,1680,693,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9919.353601385637,-4355.373995098945
+1,3,5809,735,803,1393,79,429,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7409.957426563731,-8446.396048456227
+1,3,5414,717,2155,2399,69,750,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7539.457221683533,-7382.407057081508
+2,3,260,8675,13430,1116,7015,323,0,Bulk Grocery Discounts + Loyalty Program,2,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11187.84016314584,8450.763092172338
+2,3,200,25862,19816,651,8773,6250,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-8450.23896539868,23194.56954236822
+1,3,955,5479,6536,333,2840,707,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11384.408929621255,-34.57420553929114
+2,3,514,7677,19805,937,9836,716,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-10688.829440309228,13838.700452500676
+1,3,286,1208,5241,2515,153,1442,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12233.512929469045,-4134.328678786603
+2,3,2343,7845,11874,52,4196,1697,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9398.707912168673,5670.935897809019
+1,3,45640,6958,6536,7368,1532,230,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,33479.99726665023,-4851.3080707526715
+1,3,12759,7330,4533,1752,20,2631,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,610.8099304139905,-2864.0542858030967
+1,3,11002,7075,4945,1152,120,395,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1354.9189245387806,-2566.07743171975
+1,3,3157,4888,2500,4477,273,2165,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8805.267894620076,-4601.160272992328
+1,3,12356,6036,8887,402,1382,2794,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,124.20131283766568,374.35961903535826
+1,3,112151,29627,18148,16745,4948,8550,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,103863.42532004138,9910.349628572634
+1,3,694,8533,10518,443,6907,156,0,Bulk Grocery Discounts + Loyalty Program,2,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11073.589959491805,6066.589752972472
+1,3,36847,43950,20170,36534,239,47943,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,37917.65922437252,27331.45016180844
+1,3,327,918,4710,74,334,11,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12731.952929561565,-4664.300376770637
+1,3,8170,6448,1139,2181,58,247,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4283.535364879128,-5536.684750623272
+1,3,3009,521,854,3470,949,727,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9836.436038383625,-7912.087833155584
+1,3,2438,8002,9819,6269,3459,3,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-8576.296135609009,3687.7829830039154
+2,3,8040,7639,11687,2758,6839,404,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3566.25438576333,5632.6850937453255
+2,3,834,11577,11522,275,4027,1856,0,Bulk Grocery Discounts + Loyalty Program,1,0,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-10395.707163841445,7436.840401409263
+1,3,16936,6250,1981,7332,118,64,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5076.552930418462,-6049.625031871201
+1,3,13624,295,1381,890,43,84,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,104.04579968946928,-9119.280853815257
+1,3,5509,1461,2251,547,187,409,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7656.852768525047,-6877.43313827529
+2,3,180,3485,20292,959,5618,666,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-11463.324910503228,10541.450748045378
+1,3,7107,1012,2974,806,355,1142,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6018.066744960572,-6634.610217067315
+1,3,17023,5139,5230,7888,330,1755,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5425.205178975297,-3984.5334205152476
+1,1,30624,7209,4897,18711,763,2876,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,20659.774089828228,-4656.3572098511395
+2,1,2427,7097,10391,1127,4314,1468,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9351.225310415794,4151.825586777773
+1,1,11686,2154,6824,3527,592,697,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-788.5761126997186,-3598.0890573199667
+1,1,9670,2280,2112,520,402,347,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3512.6402985627246,-6946.018678290164
+2,1,3067,13240,23127,3941,9959,731,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-6859.289477871549,18955.28217100966
+2,1,4484,14399,24708,3549,14235,1681,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-5262.980169830322,22229.004440146753
+1,1,25203,11487,9490,5065,284,6854,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,14362.18022165305,1969.2776226789174
+1,1,583,685,2216,469,954,18,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12607.38995585381,-6500.206488369578
+1,1,1956,891,5226,1383,5,1328,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-10821.231521980524,-4533.416191594988
+2,1,1107,11711,23596,955,9265,710,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-9381.225051024427,18543.180366225293
+1,1,6373,780,950,878,288,285,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6934.440104136606,-8295.392545964074
+2,1,2541,4737,6089,2946,5316,120,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9612.363476916948,-112.33343464428799
+1,1,1537,3748,5838,1859,3381,806,3,Frozen & Long-life Products Bulk Deals,-1,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10833.35483893063,-1350.7666503886312
+2,1,5550,12729,16767,864,12420,797,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-5369.56179392175,14514.663978536651
+1,1,18567,1895,1393,1801,244,2100,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5400.385800868136,-8660.136285509365
+2,1,12119,28326,39694,4736,19410,2870,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,5028.181487560274,41962.768234998555
+1,1,7291,1012,2062,1291,240,1775,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5776.690451938651,-7367.249260916813
+1,1,3317,6602,6861,1329,3961,1215,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-8743.293935776026,951.8046492475642
+2,1,2362,6551,11364,913,5957,791,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9511.290829985355,5186.9850160742335
+1,1,2806,10765,15538,1374,5828,2388,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-8130.2558951708625,10538.323553809709
+2,1,2532,16599,36486,179,13308,674,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-6753.263378550391,32252.160556261704
+1,1,18044,1475,2046,2532,130,1158,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4926.973672945971,-8428.739626951834
+2,1,18,7504,15205,1285,4797,6372,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-11003.47325925864,8762.463556588891
+1,1,4155,367,1390,2306,86,130,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8914.924686720276,-8036.035719856395
+1,1,14755,899,1382,1765,56,749,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1460.2826612278714,-8905.751801240001
+1,1,5396,7503,10646,91,4167,239,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6627.507353781187,4123.343935563533
+1,1,5041,1115,2856,7496,256,375,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7062.590321567772,-6648.387314036192
+2,1,2790,2527,5265,5612,788,1360,1,Fresh Produce Partnership Offers,-1,1,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9165.13666957173,-3543.281474824398
+1,1,7274,659,1499,784,70,659,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6022.77130576924,-8094.237622184189
+1,1,12680,3243,4157,660,761,786,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-282.01746296155943,-5065.031435318104
+2,1,20782,5921,9212,1759,2568,1553,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,8472.43982687565,-31.429935208661846
+1,1,4042,2204,1563,2286,263,689,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8758.237072191923,-6846.782049782522
+1,1,1869,577,572,950,4762,203,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-11406.799397510367,-6562.366061343082
+1,1,8656,2746,2501,6845,694,980,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3417.6809900767603,-6271.672823867864
+2,1,11072,5989,5615,8321,955,2137,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-171.88505671081475,-2351.4238378939563
+1,1,2344,10678,3828,1439,1566,490,3,Frozen & Long-life Products Bulk Deals,-1,3,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-9401.89108736478,-75.66672105571524
+1,1,25962,1780,3838,638,284,834,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,12494.703084768329,-7703.853266305023
+1,1,964,4984,3316,937,409,7,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11572.262650191495,-3692.3564777507445
+1,1,15603,2703,3833,4260,325,2563,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,3159.63157043759,-6039.888979031165
+1,1,1838,6380,2824,1218,1216,295,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10523.138461020044,-3139.143928141578
+1,1,8635,820,3047,2312,415,225,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4378.107490807641,-6905.464053364081
+1,1,18692,3838,593,4634,28,1215,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,6081.581241129015,-8465.918946457765
+1,1,7363,475,585,1112,72,216,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5994.614214670741,-8928.536771473111
+1,1,47493,2567,3779,5243,828,2253,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,34406.70107379678,-9531.1309761328
+1,1,22096,3575,7041,11422,343,2564,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,10894.555932828085,-3982.931972100311
+1,1,24929,1801,2475,2216,412,1047,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,11658.640571317179,-8591.538651332077
+1,1,18226,659,2914,3752,586,578,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5202.401638722915,-8095.436178709887
+1,1,11210,3576,5119,561,1682,2398,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1529.7666704316925,-3564.7622393166403
+1,1,6202,7775,10817,1183,3143,1970,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5505.438290356052,4009.4739711669645
+2,1,3062,6154,13916,230,8933,2784,3,Frozen & Long-life Products Bulk Deals,-1,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-8708.099598722923,8069.888214574521
+1,1,8885,2428,1777,1777,430,610,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4072.66616316452,-7037.284948488756
+1,1,13569,346,489,2077,44,659,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,221.632587515036,-9757.958919232551
+1,1,15671,5279,2406,559,562,572,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,2749.218328236053,-5767.558749237836
+1,1,8040,3795,2070,6340,918,291,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4044.077919054753,-5940.037238342602
+1,1,3191,1993,1799,1730,234,710,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9683.396192385331,-6680.023074509217
+2,1,6134,23133,33586,6746,18594,5121,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-1356.2763410826883,35068.74069929645
+1,1,6623,1860,4740,7683,205,1693,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5192.870843693401,-4945.491169278281
+1,1,29526,7961,16966,432,363,1391,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,17538.01135697702,5192.357577503193
+1,1,10379,17972,4748,4686,1547,3265,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,68.9687606937805,3591.9078574355462
+1,1,31614,489,1495,3242,111,615,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,18096.514468931346,-10910.878034747935
+1,1,11092,5008,5249,453,392,373,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1608.729711068867,-3298.548040271451
+1,1,8475,1931,1883,5004,3593,987,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4031.70771982364,-6050.535926238708
+1,1,56083,4563,2124,6422,730,3321,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,43188.25165827544,-10714.10518890163
+1,1,53205,4959,7336,3012,967,818,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,40054.81475658459,-6198.806536830644
+1,1,9193,4885,2157,327,780,548,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3678.378354027227,-5361.994821333857
+1,1,7858,1110,1094,6818,49,287,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4528.562332875379,-8377.758084955443
+1,1,23257,1372,1677,982,429,655,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,9709.93885778704,-9231.086650362193
+1,1,2153,1115,6684,4324,2894,411,1,Fresh Produce Partnership Offers,-1,1,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10146.70981951277,-2376.7802941256905
+2,1,1073,9679,15445,61,5980,1265,0,Bulk Grocery Discounts + Loyalty Program,1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-10237.531975257658,10114.765084158387
+1,1,5909,23527,13699,10155,830,3636,3,Frozen & Long-life Products Bulk Deals,-1,3,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-2208.5185745093513,13452.44585685937
+2,1,572,9763,22182,2221,4882,2563,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-9876.74687078128,14997.154242582308
+1,1,20893,1222,2576,3975,737,3628,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,8094.882881234998,-8133.399441438605
+2,1,11908,8053,19847,1069,6374,698,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,529.289079348373,11536.077991031192
+1,1,15218,258,1138,2516,333,204,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1895.0791313858808,-9418.126482765274
+1,1,4720,1032,975,5500,197,56,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7827.3033927210845,-8096.308404045085
+1,1,2083,5007,1563,1120,147,1550,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-10449.794508645613,-5155.6999922009545
+1,1,514,8323,6869,529,93,1040,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11378.001081768454,747.480806910613
+1,3,36817,3045,1493,4802,210,1824,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,23806.388118631337,-10093.570919667627
+1,3,894,1703,1841,744,759,1153,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12082.824579868126,-6307.8556362454365
+1,3,680,1610,223,862,96,379,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-12432.703043063371,-7857.903236778117
+1,3,27901,3749,6964,4479,603,2503,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,15515.84371548105,-4372.664213059712
+1,3,9061,829,683,16919,621,139,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1888.2137978195387,-8958.612887169369
+1,3,11693,2317,2543,5845,274,1409,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-621.5268055496217,-6907.009646820642
+2,3,17360,6200,9694,1293,3620,1721,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5127.222254626244,1262.2032009686227
+1,3,3366,2884,2431,977,167,1104,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9453.058381731487,-5744.460070497185
+2,3,12238,7108,6235,1093,2328,2079,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,25.590002579985594,-795.5118879597339
+1,3,49063,3965,4252,5970,1041,1404,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,36189.83349865214,-8606.296983858338
+1,3,25767,3613,2013,10303,314,1384,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,13923.947595369174,-8270.832958433877
+1,3,68951,4411,12609,8692,751,2406,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,56664.56256857815,-4286.0456308338535
+1,3,40254,640,3600,1042,436,18,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,26303.48085634302,-10053.34488007824
+1,3,7149,2247,1242,1619,1226,128,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5885.307756552198,-7081.418568463201
+1,3,15354,2102,2828,8366,386,1027,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,3302.364161577929,-7233.038422527121
+1,3,16260,594,1296,848,445,258,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,2711.8151563614483,-9164.036501831213
+1,3,42786,286,471,1388,32,22,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,28596.45356166669,-13062.318213617978
+1,3,2708,2160,2642,502,965,1522,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-10219.906526205563,-5559.482308126986
+1,3,6022,3354,3261,2507,212,686,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6547.008819380948,-5197.265371314623
+1,3,2838,3086,4329,3838,825,1060,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9399.11006543311,-3946.3194868677356
+2,2,3996,11103,12469,902,5952,741,3,Frozen & Long-life Products Bulk Deals,0,3,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-7301.043574887627,8194.588699876438
+1,2,21273,2013,6550,909,811,1854,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,8217.895317039229,-4745.70388161938
+2,2,7588,1897,5234,417,2208,254,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5434.841534238299,-3869.7280961902425
+1,2,19087,1304,3643,3045,710,898,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,6079.4235389708065,-7223.777936927081
+2,2,8090,3199,6986,1455,3712,531,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4512.609606156822,-1368.227912100997
+2,2,6758,4560,9965,934,4538,1037,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5515.844063703601,2099.2956348620282
+1,2,444,879,2060,264,290,259,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12739.356709573938,-6729.042647320683
+2,2,16448,6243,6360,824,2662,2005,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,3991.2965254149185,-1488.9493903171033
+2,2,5283,13316,20399,1809,8752,172,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-5208.353544898651,16230.549365828645
+2,2,2886,5302,9785,364,6236,555,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9349.805710031229,3376.2143222980576
+2,2,2599,3688,13829,492,10069,59,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9618.109437401457,7037.2056164123405
+2,2,161,7460,24773,617,11783,2410,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-10701.232992147727,18378.40422301834
+2,2,243,12939,8852,799,3909,211,0,Bulk Grocery Discounts + Loyalty Program,2,0,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-11003.461380010978,6016.418896915737
+2,2,6468,12867,21570,1840,7558,1543,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-3926.9876862756773,16404.677217349017
+1,2,17327,2374,2842,1149,351,925,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4156.579748882317,-7183.759069334785
+1,2,6987,1020,3007,416,257,656,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6224.080642613164,-6648.220851382926
+2,2,918,20655,13567,1465,6846,806,3,Frozen & Long-life Products Bulk Deals,-1,3,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-8997.800733690723,14621.330605692337
+1,2,7034,1492,2405,12569,299,1117,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4275.24463153467,-7056.142021741255
+1,2,29635,2335,8280,3046,371,117,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,16739.591716995485,-4481.712558994183
+2,2,2137,3737,19172,1274,17120,142,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-9659.458274293702,13765.059498141725
+1,2,9784,925,2405,4447,183,297,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2951.012690507234,-7589.9036959210935
+1,2,10617,1795,7647,1483,857,1233,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2102.1498517266937,-2870.061613473292
+2,2,1479,14982,11924,662,3891,3508,3,Frozen & Long-life Products Bulk Deals,-1,3,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-9156.036442572613,9466.533760643413
+1,2,7127,1375,2201,2679,83,1059,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-5720.471937991485,-7179.809058697061
+1,2,1182,3088,6114,978,821,1637,3,Frozen & Long-life Products Bulk Deals,-1,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11302.601288702066,-2312.266556144561
+1,2,11800,2713,3558,2121,706,51,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1069.5244138048256,-5788.468091166562
+2,2,9759,25071,17645,1128,12408,1625,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,387.06766641087415,21124.379292604557
+1,2,1774,3696,2280,514,275,834,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-11008.291115033795,-5232.271568158212
+1,2,9155,1897,5167,2714,228,1113,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3486.280763371942,-4811.659877707265
+1,2,15881,713,3315,3703,1470,229,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,2906.174073615606,-7197.619330635731
+1,2,13360,944,11593,915,1679,573,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,578.9107194527078,-322.0052953122795
+1,2,25977,3587,2464,2369,140,1092,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,12926.104225624751,-7894.321519040861
+1,2,32717,16784,13626,60869,1272,5609,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,31007.116496510695,6277.80042159498
+1,2,4414,1610,1431,3498,387,834,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8281.405651512632,-7264.357775914377
+1,2,542,899,1664,414,88,522,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12623.411238207165,-7093.948429650427
+1,2,16933,2209,3389,7849,210,1534,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4848.804811360098,-6949.245235914468
+1,2,5113,1486,4583,5127,492,739,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7178.866573099961,-4993.158206554215
+1,2,9790,1786,5109,3570,182,1043,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2757.2193646798205,-5020.329843578575
+2,2,11223,14881,26839,1234,9606,1102,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1147.9519806311,21680.65776209537
+1,2,22321,3216,1447,2208,178,2602,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,9326.378998195747,-8355.797137326157
+2,2,8565,4980,67298,131,38102,1215,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-519.0417471368401,58241.05919749832
+2,2,16823,928,2743,11559,332,3486,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5243.746392552841,-8005.228600943396
+2,2,27082,6817,10790,1365,4111,2139,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,14799.306732582265,1544.972065709062
+1,2,13970,1511,1330,650,146,778,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,596.1193987938477,-8487.595017217582
+1,2,9351,1347,2611,8170,442,868,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2705.72190949976,-7109.319813040193
+1,2,3,333,7021,15601,15,550,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10572.29953653174,-3539.7006711536096
+1,2,2617,1188,5332,9584,573,1942,1,Fresh Produce Partnership Offers,-1,1,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-8845.873951849033,-4283.275613789474
+2,3,381,4025,9670,388,7271,1371,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11905.93058707914,3330.9582559154187
+2,3,2320,5763,11238,767,5162,2158,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-9579.090542435617,4479.145345158897
+1,3,255,5758,5923,349,4595,1328,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12039.547842191425,394.3977865225261
+2,3,1689,6964,26316,1456,15469,37,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-9234.015409918993,20328.86099092004
+1,3,3043,1172,1763,2234,217,379,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9875.262191868165,-7149.192429531632
+1,3,1198,2602,8335,402,3843,303,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11409.122361013575,172.2055976743286
+2,3,2771,6939,15541,2693,6600,1115,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-8519.074503846095,8755.72251250989
+2,3,27380,7184,12311,2809,4621,1022,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,15368.736124875848,2959.8095795382415
+1,3,3428,2380,2028,1341,1184,665,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9460.001988206417,-5979.7301773142335
+2,3,5981,14641,20521,2005,12218,445,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-4334.647718779101,18208.279304152922
+1,3,3521,1099,1997,1796,173,995,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9427.396382954332,-7033.515281495125
+2,3,1210,10044,22294,1741,12638,3137,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-9301.52619831017,18032.570164339995
+1,3,608,1106,1533,830,90,195,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12500.837162197156,-7120.364492058737
+2,3,117,6264,21203,228,8682,1111,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-11234.698828962739,13836.911868062083
+1,3,14039,7393,2548,6386,1333,2341,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,2423.2991591423197,-4114.500069346767
+1,3,190,727,2012,245,184,127,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-13019.907993131199,-6861.955653722341
+1,3,22686,134,218,3157,9,548,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,9239.591601587506,-11122.328236214957
+2,3,37,1275,22272,137,6747,110,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-11920.010595523769,11327.402049033137
+1,3,759,18664,1660,6114,536,4100,1,Fresh Produce Partnership Offers,-1,1,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-9149.91717215686,2303.3981619949827
+1,3,796,5878,2109,340,232,776,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11739.60210218618,-4145.121394280478
+1,3,19746,2872,2006,2601,468,503,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,6719.392178315344,-7842.203295568975
+1,3,4734,607,864,1206,159,405,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8502.183163430615,-8315.50839377356
+1,3,2121,1601,2453,560,179,712,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-10913.289771525833,-6261.88181025579
+1,3,4627,997,4438,191,1335,314,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8508.608778676178,-4926.344054758876
+1,3,2615,873,1524,1103,514,468,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-10512.52030765558,-7304.0500168704975
+2,3,4692,6128,8025,1619,4515,3105,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7217.368375197942,1750.0764391384255
+1,3,9561,2217,1664,1173,222,447,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3546.7131886391126,-7381.2825961682765
+1,3,3477,894,534,1457,252,342,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9681.921595192443,-8255.069620408158
+1,3,22335,1196,2406,2046,101,558,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,8990.930003141255,-8807.777289521238
+1,3,6211,337,683,1089,41,296,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7128.114434127929,-8803.687778206106
+2,3,39679,3944,4955,1364,523,2235,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,26425.187409754035,-7097.188749168104
+1,3,20105,1887,1939,8164,716,790,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7811.88038378352,-8438.377278659606
+1,3,3884,3801,1641,876,397,4829,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8648.024653980303,-5634.2646992330265
+2,3,15076,6257,7398,1504,1916,3113,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,2901.3938517201004,-758.344371245892
+1,3,6338,2256,1668,1492,311,686,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6624.865583871296,-6961.414059485954
+1,3,5841,1450,1162,597,476,70,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7418.500970554992,-7667.186771202163
+2,3,3136,8630,13586,5641,4666,1426,3,Frozen & Long-life Products Bulk Deals,0,3,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-7594.033525776314,7348.730939193034
+1,3,38793,3154,2648,1034,96,1242,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,25207.370492167734,-9377.121202118808
+1,3,3225,3294,1902,282,68,1114,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9678.13347599207,-5944.447541749541
+2,3,4048,5164,10391,130,813,179,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8217.50572827204,1641.4741117924968
+1,3,28257,944,2146,3881,600,270,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,14983.89720216871,-9660.098673227376
+1,3,17770,4591,1617,9927,246,532,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,6093.8958403531415,-7251.018888718152
+1,3,34454,7435,8469,2540,1711,2893,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,22177.70225750649,-1582.163131369637
+1,3,1821,1364,3450,4006,397,361,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10674.009763114387,-5593.539561260454
+1,3,10683,21858,15400,3635,282,5120,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1467.4080801037107,13370.66722288928
+1,3,11635,922,1614,2583,192,1068,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1424.0473987190817,-8318.804251480131
+1,3,1206,3620,2857,1945,353,967,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-11310.123754774128,-4758.170346350353
+1,3,20918,1916,1573,1960,231,961,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7656.592474899937,-8844.468280298495
+1,3,9785,848,1172,1677,200,406,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3449.993134767441,-8508.194182236479
+1,3,9385,1530,1422,3019,227,684,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3519.359272562342,-7920.414355425948
+1,3,3352,1181,1328,5502,311,1000,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9059.634212271485,-7502.732755689258
+1,3,2647,2761,2313,907,95,1827,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-10138.27369817092,-5802.322268619955
+1,3,518,4180,3600,659,122,654,2,Household Essentials Coupon (Detergents/Paper),-1,2,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12084.02167350525,-3903.2997175545997
+1,3,23632,6730,3842,8620,385,819,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,12033.91989580131,-5003.250245662009
+1,3,12377,865,3204,1398,149,452,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-830.716572262143,-7243.239888335151
+1,3,9602,1316,1263,2921,841,290,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3389.2653417627225,-7972.700582712283
+2,3,4515,11991,9345,2644,3378,2213,3,Frozen & Long-life Products Bulk Deals,0,3,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-6495.03494222102,5317.573560032519
+1,3,11535,1666,1428,6838,64,743,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-815.9062891874964,-8211.186788545052
+1,3,11442,1032,582,5390,74,247,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1290.0925360542606,-9172.321490050974
+1,3,9612,577,935,1601,469,375,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3681.948495162347,-8712.119201264495
+1,3,4446,906,1238,3576,153,1014,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-8321.5533894436,-7855.269420817255
+1,3,27167,2801,2128,13223,92,1902,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,15681.52381370712,-8862.807300167073
+1,3,26539,4753,5091,220,10,340,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,13400.155905609217,-5396.622679615981
+1,3,25606,11006,4604,127,632,288,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,13194.741801765396,-2214.4510264793144
+1,3,18073,4613,3444,4324,914,715,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,5658.938864425492,-5516.844053010173
+1,3,6884,1046,1167,2069,593,378,2,Household Essentials Coupon (Detergents/Paper),0,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6204.1920711476,-7954.352551864153
+1,3,25066,5010,5026,9806,1092,960,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,13484.020857969625,-4899.611127847334
+2,3,7362,12844,18683,2854,7883,553,3,Frozen & Long-life Products Bulk Deals,0,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-3149.6366402724198,14129.751340515237
+2,3,8257,3880,6407,1646,2730,344,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4279.340228472183,-1851.1706944118796
+1,3,8708,3634,6100,2349,2123,5137,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-3449.806206244313,-2224.028867347749
+1,3,6633,2096,4563,1389,1860,1892,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6122.503417721251,-4226.343630029818
+1,3,2126,3289,3281,1535,235,4365,1,Fresh Produce Partnership Offers,-1,1,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-10255.945953561766,-4547.952108638527
+1,3,97,3605,12400,98,2970,62,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-12169.153893171433,3592.4505976867567
+1,3,4983,4859,6633,17866,912,2435,1,Fresh Produce Partnership Offers,-1,1,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-4717.388965252101,-1659.7990570052725
+1,3,5969,1990,3417,5679,1135,290,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-6304.6399384528795,-5520.453797892458
+2,3,7842,6046,8552,1691,3540,1874,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4184.771444766595,1334.4649857487802
+2,3,4389,10940,10908,848,6728,993,3,Frozen & Long-life Products Bulk Deals,0,3,Dairy Heavy Shoppers,Buy-One-Get-One Dairy Offers + Loyalty Milk Points,-7029.6214927504025,7172.398355510559
+1,3,5065,5499,11055,364,3485,1063,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-7065.899138253688,3231.766156073558
+2,3,660,8494,18622,133,6740,776,0,Bulk Grocery Discounts + Loyalty Program,1,0,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-10616.625110228415,12226.784289318553
+1,3,8861,3783,2223,633,1580,1521,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4024.8256490776766,-5501.131671115619
+1,3,4456,5266,13227,25,6818,1393,0,Bulk Grocery Discounts + Loyalty Program,-1,0,General Low-Volume Consumers,Seasonal Discounts + First-Time Buyer Coupons,-7607.868843712163,6082.570642593799
+2,3,17063,4847,9053,1031,3415,1784,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4599.598543721046,40.66713211189199
+1,3,26400,1377,4172,830,948,1218,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,12944.865778353082,-7443.875451889502
+2,3,17565,3686,4657,1059,1803,668,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4618.226446358438,-4628.087086050832
+2,3,16980,2884,12232,874,3213,249,3,Frozen & Long-life Products Bulk Deals,-1,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4349.261531595212,1309.5342785610446
+1,3,11243,2408,2593,15348,108,1886,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,434.71430083935047,-6983.415526552093
+1,3,13134,9347,14316,3141,5079,1894,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,1949.2434049904841,7395.21798492322
+1,3,31012,16687,5429,15082,439,1163,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,21552.683478549327,448.06514791430527
+1,3,3047,5970,4910,2198,850,317,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-9110.420165736694,-2040.197668437354
+1,3,8607,1750,3580,47,84,2501,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-4447.71291784186,-5963.7458431313225
+1,3,3097,4230,16483,575,241,2080,3,Frozen & Long-life Products Bulk Deals,-1,3,Bulk Grocery Buyers,Bulk Purchase Rewards + Free Delivery Subscription,-8683.169819028293,5814.085781024127
+1,3,8533,5506,5160,13486,1377,1498,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-1997.3774051714317,-2646.605842707543
+1,3,21117,1162,4754,269,1328,395,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,7651.376242577031,-6423.038041350361
+1,3,1982,3218,1493,1541,356,1449,2,Household Essentials Coupon (Detergents/Paper),-1,2,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-10713.738253567431,-6058.109767059863
+1,3,16731,3922,7994,688,2371,838,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,3988.798205954603,-1638.445212805187
+1,3,29703,12051,16027,13135,182,2204,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,20140.84849313661,6306.877227132038
+1,3,39228,1431,764,4510,93,2346,1,Fresh Produce Partnership Offers,-1,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,25912.24994475703,-11757.647107319728
+2,3,14531,15488,30243,437,14841,1867,3,Frozen & Long-life Products Bulk Deals,0,3,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,4555.114998634768,26201.75860286713
+1,3,10290,1981,2232,1038,168,2125,1,Fresh Produce Partnership Offers,0,1,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-2734.3709200541634,-7070.775335310968
+1,3,2787,1698,2510,65,477,52,0,Bulk Grocery Discounts + Loyalty Program,-1,0,Fresh Food Priority Consumers,Fresh Grocery Cashback + Weekly Membership Discounts,-10370.125314085588,-6161.464908756717
